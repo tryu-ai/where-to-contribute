@@ -1,0 +1,70 @@
+<!doctype html>
+<html lang="en"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="referrer" content="no-referrer">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; base-uri 'none'; form-action 'none'; script-src 'unsafe-inline'; style-src 'unsafe-inline'; img-src data:; object-src 'none'; connect-src 'none'">
+<meta property="og:type" content="website">
+<link rel="canonical" href="https://tryu-ai.github.io/where-to-contribute/">
+<meta property="og:url" content="https://tryu-ai.github.io/where-to-contribute/">
+<meta property="og:image" content="https://tryu-ai.github.io/where-to-contribute/preview.png">
+<meta property="og:title" content="OpenRoute · Check before you code">
+<meta property="og:description" content="27,199 pull requests, 60 public projects. Put historical merge data next to today’s contribution rules.">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="description" content="Compare contribution rules with historical pull-request cohorts for 60 public projects. Linked sources. No sign-in.">
+<link rel="icon" href="data:,"><title>OpenRoute · Check before you code</title>
+<style>__CSS__</style></head><body>
+<header><div class="frame mast"><strong><svg width="28" height="28" viewBox="0 0 28 28" aria-hidden="true"><rect rx="7" width="28" height="28" fill="#2351ca"/><path d="M8 8v12M20 9c0 8-12 4-12 10" stroke="white" stroke-width="2" fill="none"/><g fill="#b5f5d8"><circle r="3" cx="8" cy="8"/><circle r="3" cx="20" cy="8"/><circle r="3" cx="8" cy="21"/></g></svg>OpenRoute</strong><div class="links"><a href="#study" data-zh="研究结果">Study</a><a href="#scope" data-zh="统计口径">Method</a><button id="language">中文</button></div></div></header>
+<main class="frame"><section class="intro">
+<div class="cap" data-zh="开源贡献指南　 /　2026.12.13 快照">OPEN SOURCE FIELD GUIDE　 /　 13 DEC 2026</div>
+<h1 data-zh="写代码前，先看项目收不收。">Check the rules before you code.</h1>
+<p data-zh="60 个项目，27,199 个公开 PR。查看项目的准入文件，再看过去的评审与合并记录。">60 projects and 27,199 public pull requests. Read the contribution policy first, then put historical response and merge data in context.</p>
+</section>
+<section id="browse" class="explorer">
+<div class="pickers">
+<label class="search"><span data-zh="找项目">Find a repository</span><input id="name" type="search" autocomplete="off" spellcheck="false" maxlength="90" placeholder="LeRobot, OpenCV, MCP…"></label>
+<label><span data-zh="方向">Area</span><select id="area"></select></label>
+<label><span data-zh="核对项">Check first</span><select id="kind"></select></label>
+<button id="reset" class="clear" data-zh="重置">Reset</button>
+</div>
+<div class="examples"><span data-zh="直接查看">Try</span><button data-p="openai/openai-agents-python">Agents SDK</button><button data-p="huggingface/lerobot">LeRobot</button><button data-p="torchgeo/torchgeo">TorchGeo</button><button data-p="modelcontextprotocol/python-sdk">MCP</button><button data-p="opencv/opencv">OpenCV</button></div>
+<div class="split">
+<aside><div class="sidehead"><b id="hits"></b><span data-zh="按名称排列">A to Z</span></div><div id="choices" role="region" aria-label="Repository list"></div></aside>
+<article id="selection"><section id="choose" hidden data-zh="没有结果。请清除筛选，或换一个关键词。">No matches. Clear filters or change your search.</section>
+<div id="detail">
+<div class="row badges"><span class="pill" id="badge"></span><span id="topic"></span></div>
+<h2 id="current"></h2>
+<p id="opinion"></p>
+<div id="sources"></div>
+<div id="act"></div>
+<p class="fine" data-zh="快照只摘录一部分规则。提交前打开现行文件，查重并核对维护者要求。">These notes are selective. Check live files, duplicates and maintainer requirements before submitting.</p>
+<div class="divider"></div>
+<div class="row"><h3 data-zh="历史合并情况">Historical merges</h3><label class="mode"><span class="a11y" data-zh="历史样本口径">Historical sample</span><select id="cohort"></select></label></div>
+<div id="compare"></div>
+<p id="delta"></p>
+<div id="seven"></div>
+<details id="more"><summary data-zh="核对分母、早期反馈与样本区间">Counts, early feedback and intervals</summary><div class="scroller"><table><thead><tr><th data-zh="指标">Measure</th><th>2025</th><th>2026</th></tr></thead><tbody id="counts"></tbody></table></div><p id="sampleText" class="fine"></p></details>
+</div></article>
+</div>
+<p class="fine" id="fixedNote"></p>
+</section>
+<section id="study">
+<div class="cap" data-zh="两段相同长度的观察期　 /　各四周">TWO FOUR-WEEK WINDOWS</div>
+<h2 data-zh="合并更多，比例却更低。">More merged. A smaller share.</h2>
+<p id="studytext"></p>
+<div class="stats"><div><small data-zh="28 天内合并比例下降">Lower 28-day share</small><strong id="down"></strong></div><div><small data-zh="其中合并数量上升">Also more merges</small><strong id="upcount"></strong></div><div><small data-zh="比例变化中位数">Median change</small><strong id="median"></strong></div></div>
+<div class="chartbox">
+<div class="chartintro"><h3 data-zh="按项目比较 28 天合并比例">28-day merge share by project</h3><div id="studyModes"></div></div>
+<p class="fine" data-zh="两期均至少 20 个对应样本。每行从空心圆到实心圆。点名称查政策。搜索和行业筛选只影响上面的列表。">At least 20 eligible requests in both windows. Follow each row from the open circle to the filled one. Select any name for the policy. Search filters affect only the list above.</p>
+<div id="chartTop"></div><div id="chart"></div>
+</div>
+<p id="totals"></p>
+<details><summary data-zh="换一组统计口径，还能看到吗？">Does it persist under different choices?</summary><div class="scroller"><table><thead><tr><th data-zh="样本">Sample</th><th data-zh="项目数">Paired</th><th data-zh="下降">Down</th><th data-zh="上升">Up</th><th data-zh="变化中位数">Median change</th></tr></thead><tbody id="checks"></tbody></table></div><p id="jack"></p></details>
+</section>
+<section id="scope"><div class="cap" data-zh="解读边界">READING THE RESULTS</div><h2 data-zh="哪些问题还回答不了？">What can’t we conclude?</h2>
+<div id="definitions"></div>
+<p class="links"><a href="https://github.com/tryu-ai/where-to-contribute/blob/main/protocol.md" rel="noreferrer" target="_blank" data-zh="分析计划">Study plan</a><a href="https://github.com/tryu-ai/where-to-contribute/blob/main/cohorts.json" rel="noreferrer" target="_blank" data-zh="汇总计数">Aggregate counts</a><a href="https://github.com/tryu-ai/where-to-contribute/blob/main/guidance.json" rel="noreferrer" target="_blank" data-zh="规则索引">Policy notes</a><a href="https://docs.github.com/en/graphql/reference/pulls" rel="noreferrer" target="_blank" data-zh="字段来源">Field reference</a></p>
+</section></main>
+<footer class="frame"><span data-zh="独立开放研究 · AI 辅助整理 · 无站内跟踪">Independent open study · AI assisted · No in-page tracking</span><a href="https://github.com/tryu-ai/where-to-contribute" rel="noreferrer" target="_blank">GitHub ↗</a><a href="#browse" data-zh="回到项目">Back to projects ↑</a></footer>
+<script>const payload=__DATA__;
+__APP__
+</script></body></html>

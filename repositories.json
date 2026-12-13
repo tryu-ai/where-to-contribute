@@ -1,0 +1,72 @@
+{
+  "robotics": [
+    "huggingface/lerobot",
+    "isaac-sim/IsaacLab",
+    "NVIDIA/Isaac-GR00T",
+    "google-deepmind/mujoco",
+    "Physical-Intelligence/openpi",
+    "mani-skill/ManiSkill",
+    "robocasa/robocasa",
+    "RoboTwin-Platform/RoboTwin",
+    "Farama-Foundation/Gymnasium-Robotics",
+    "ros-controls/ros2_control",
+    "google-deepmind/mujoco_playground",
+    "moveit/moveit2",
+    "ros-navigation/navigation2",
+    "Sage-PhysicalAI/InternNav",
+    "OpenMOSS/VLABench",
+    "openvla/openvla"
+  ],
+  "ml": [
+    "huggingface/datasets",
+    "huggingface/diffusers",
+    "huggingface/transformers",
+    "huggingface/trl",
+    "huggingface/accelerate",
+    "huggingface/peft",
+    "vllm-project/vllm",
+    "sgl-project/sglang",
+    "modelscope/DiffSynth-Studio",
+    "OpenDCAI/DataFlow",
+    "redai-studio/Relax",
+    "OpenRLHF/OpenRLHF",
+    "verl-project/verl",
+    "unslothai/unsloth",
+    "ml-explore/mlx",
+    "PaddlePaddle/PaddleOCR"
+  ],
+  "vision": [
+    "viser-project/viser",
+    "nerfstudio-project/nerfstudio",
+    "nerfstudio-project/gsplat",
+    "isl-org/Open3D",
+    "opencv/opencv",
+    "facebookresearch/sam2",
+    "roboflow/supervision",
+    "facebookresearch/pytorch3d"
+  ],
+  "agent": [
+    "openai/openai-agents-python",
+    "langchain-ai/langgraph",
+    "huggingface/smolagents",
+    "modelcontextprotocol/python-sdk",
+    "stanfordnlp/dspy",
+    "EleutherAI/lm-evaluation-harness",
+    "UKGovernmentBEIS/inspect_ai",
+    "harbor-framework/harbor",
+    "EvolvingLMMs-Lab/lmms-eval",
+    "openai/codex",
+    "langfuse/langfuse",
+    "openai/evals"
+  ],
+  "geo": [
+    "rasterio/rasterio",
+    "geopandas/geopandas",
+    "pydata/xarray",
+    "torchgeo/torchgeo",
+    "OSGeo/gdal",
+    "gee-community/geemap",
+    "stac-utils/pystac",
+    "stac-utils/pystac-client"
+  ]
+}

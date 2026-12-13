@@ -1,0 +1,622 @@
+{
+  "checked": "2026-12-13",
+  "timezone": "UTC",
+  "guides": {
+    "openai/openai-agents-python": {
+      "kind": "limited",
+      "zh": "当前只收仓库协作者的 PR。其他人走问题反馈，即使只改示例或文档也一样。",
+      "en": "Only repository collaborators may open PRs. Others can report issues. This includes docs and examples.",
+      "commit": "f997fdc44f9a99b6c41d5b75ea59620100144c58",
+      "branch": "main",
+      "paths": [
+        "CONTRIBUTING.md"
+      ]
+    },
+    "modelcontextprotocol/python-sdk": {
+      "kind": "gate",
+      "zh": "通常须用关闭关键词关联本仓库问题，且已获维护者指派或问题有 help wanted 标签。先读例外。",
+      "en": "Link a qualifying local issue with a closing keyword. Ordinarily it must be assigned to you or labeled help wanted. Read exceptions.",
+      "commit": "51a5962b1e246802a2cca54e8fdf81799c2a30fb",
+      "branch": "main",
+      "paths": [
+        "CONTRIBUTING.md"
+      ]
+    },
+    "UKGovernmentBEIS/inspect_ai": {
+      "kind": "gate",
+      "zh": "未列入合格贡献者名单时，先等维护者标记 accepted，再关联问题。注明 AI 工具及评审结果。",
+      "en": "Unless already qualified, start from a maintainer-accepted issue. Link it and report AI tools and review findings.",
+      "commit": "b0a495330a9284fb6a43ef1924a3351f98c99f13",
+      "branch": "main",
+      "paths": [
+        "CONTRIBUTING.md"
+      ]
+    },
+    "huggingface/trl": {
+      "kind": "gate",
+      "zh": "新贡献者先让维护者指派问题，再按模板提交。项目明确暂不评审新人的全 AI 生成 PR。",
+      "en": "First-timers need an assigned issue and a completed template. Fully AI-generated first contributions will not be reviewed.",
+      "commit": "0ddb8f9d162c18faf0ac8de3960bccd916e7c758",
+      "branch": "main",
+      "paths": [
+        "CONTRIBUTING.md",
+        ".github/PULL_REQUEST_TEMPLATE.md"
+      ]
+    },
+    "OSGeo/gdal": {
+      "kind": "human",
+      "zh": "不接受自主代理代投，也排除缺少人工理解的生成式开发。先看完整 AI 政策。",
+      "en": "Autonomous agents may not contribute. Review the full AI policy before considering human-led work.",
+      "commit": "38b3bfed88db0e3e81de984525a05483b6b659dd",
+      "branch": "master",
+      "paths": [
+        "CONTRIBUTING.md"
+      ]
+    },
+    "stanfordnlp/dspy": {
+      "kind": "human",
+      "zh": "允许辅助编程，禁止全自主 AI 代投问题、PR 或评审。",
+      "en": "Assisted coding is welcome. Fully autonomous agents must not file issues, PRs or reviews.",
+      "commit": "94117776db07e17c503d94311f396626e08aec73",
+      "branch": "main",
+      "paths": [
+        "CONTRIBUTING.md"
+      ]
+    },
+    "ros-navigation/navigation2": {
+      "kind": "human",
+      "zh": "模板要求注明 AI 代码及人工验证，禁止 AI 代写人际沟通。每个提交需本人确认 DCO 签署。",
+      "en": "The template calls for manual validation of AI code and bans AI-written interpersonal communication. Sign off every commit under the DCO.",
+      "commit": "5cc04dc901fb0316364ade345cdf77173500c641",
+      "branch": "main",
+      "paths": [
+        ".github/PULL_REQUEST_TEMPLATE.md",
+        "CONTRIBUTING.md"
+      ]
+    },
+    "harbor-framework/harbor": {
+      "kind": "human",
+      "zh": "文字首稿和终稿由人写，说明代理使用范围。集成应提供至少一个真实用户的需求证据。",
+      "en": "People write the first and final communication drafts. Disclose agent use. Integrations need evidence of at least one user request.",
+      "commit": "956fcb575dcc0cc21810c18445f68f38a4efb22a",
+      "branch": "main",
+      "paths": [
+        "CONTRIBUTING.md"
+      ]
+    },
+    "ml-explore/mlx": {
+      "kind": "human",
+      "zh": "允许 AI 辅助。作者须验证贡献、保有控制，书面说明用自己的表达。",
+      "en": "AI assistance is permitted. Validate the changes, retain human control and use your own voice in writing.",
+      "commit": "afac18fc1745e424ed4ed8c5576cbf6d1680a180",
+      "branch": "main",
+      "paths": [
+        "CONTRIBUTING.md"
+      ]
+    },
+    "huggingface/lerobot": {
+      "kind": "review",
+      "zh": "披露重要 AI 协助，对变更负责。指南希望先评审另一份开放 PR，新硬件通常适合做独立插件。",
+      "en": "Disclose substantial AI help. The guide asks contributors to review another open PR first and usually recommends plugins for hardware.",
+      "commit": "09227cf4ec76287a2a3858645b532418b799cdf1",
+      "branch": "main",
+      "paths": [
+        "AI_POLICY.md",
+        "CONTRIBUTING.md"
+      ]
+    },
+    "opencv/opencv": {
+      "kind": "review",
+      "zh": "自 2026 年 12 月 8 日起新改动投 5.x，维护者要求的回移例外。明确标出 AI 内容并由人核查。",
+      "en": "New patches target 5.x from 8 Dec 2026, except requested backports. Clearly mark AI-generated content and review it personally.",
+      "commit": "6d24c76749657d234964e39dd9a0bee852177e31",
+      "branch": "5.x",
+      "paths": [
+        "CONTRIBUTING.md",
+        "AI_POLICY.md"
+      ]
+    },
+    "huggingface/datasets": {
+      "kind": "review",
+      "zh": "说明真实用户问题，先核对范围。允许 AI 辅助，不强制披露，作者应能解释全部变更。",
+      "en": "Demonstrate a real user problem and check scope. AI help is allowed without mandatory disclosure. Be able to explain the change.",
+      "commit": "ac5c3058c5775ba15877bd5bb4cc5d0381ca831c",
+      "branch": "main",
+      "paths": [
+        "CONTRIBUTING.md"
+      ]
+    },
+    "huggingface/transformers": {
+      "kind": "review",
+      "zh": "处理欢迎贡献或新模型的事项前先查重。已有对应 PR 时不要再开一个竞争版本。",
+      "en": "Before taking a contributions-welcome or new-model issue, check for an existing PR. Do not duplicate one.",
+      "commit": "47436e55be7badb627a8a41e7aa583e2de4afffc",
+      "branch": "main",
+      "paths": [
+        "CONTRIBUTING.md"
+      ]
+    },
+    "huggingface/diffusers": {
+      "kind": "review",
+      "zh": "先看 AI 使用指南。PR 模板希望附上最后一轮代理自查记录。",
+      "en": "Read the AI guide. The template asks agent users to include the final self-review notes.",
+      "commit": "c09288269fc9aa6902686dc29c38ef6af77c8d65",
+      "branch": "main",
+      "paths": [
+        ".github/PULL_REQUEST_TEMPLATE.md"
+      ]
+    },
+    "pydata/xarray": {
+      "kind": "review",
+      "zh": "模板单列 AI 披露、测试和责任确认，另查完整项目政策。",
+      "en": "The template calls for disclosure, testing and responsibility for generated content. Check the complete policy.",
+      "commit": "54cc83fbf06e9d5b6a64969bf9d701f1bf0538f3",
+      "branch": "main",
+      "paths": [
+        ".github/PULL_REQUEST_TEMPLATE.md"
+      ]
+    },
+    "isaac-sim/IsaacLab": {
+      "kind": "proof",
+      "zh": "检查 DCO、覆盖范围和分包变更记录。修改测试须按仓库的测试审核标准复核。",
+      "en": "Check the DCO, focused coverage and per-package changelog fragments. Test changes need the repository test audit.",
+      "commit": "c208a4dd2fc78f3f3bea5d260ae5f00f9b9788c6",
+      "branch": "main",
+      "paths": [
+        ".github/PULL_REQUEST_TEMPLATE.md",
+        "CONTRIBUTING.md"
+      ]
+    },
+    "google-deepmind/mujoco": {
+      "kind": "signature",
+      "zh": "需要适用的 Google 贡献者许可协议。先讨论较大改动。",
+      "en": "Check the Google contributor agreement. Discuss larger changes before starting.",
+      "commit": "dc610028a9355d9f9b178191a6d718ee6375ce65",
+      "branch": "main",
+      "paths": [
+        "CONTRIBUTING.md"
+      ]
+    },
+    "roboflow/supervision": {
+      "kind": "signature",
+      "zh": "须签贡献者许可协议。指南要求个人 fork，另查 AI 辅助贡献政策。",
+      "en": "A contributor agreement is required. Use a personal fork and check the separate AI contribution policy.",
+      "commit": "b6177b5702beebba3fdd133824c7dc260200dc0f",
+      "branch": "develop",
+      "paths": [
+        ".github/CONTRIBUTING.md"
+      ]
+    },
+    "EvolvingLMMs-Lab/lmms-eval": {
+      "kind": "proof",
+      "zh": "改动评测行为时，评审前需要真实端到端证据。",
+      "en": "Changes to evaluation behavior require real end-to-end evidence before review.",
+      "commit": "2f752521d06e0a1b94b5cd8f9dbf9b83e8e0493d",
+      "branch": "main",
+      "paths": [
+        "CONTRIBUTING.md"
+      ]
+    },
+    "vllm-project/vllm": {
+      "kind": "review",
+      "zh": "PR 模板有 AI 协助声明与验证项目。另查贡献指南。",
+      "en": "Review the AI-use checkbox and validation requirements in the PR template, plus the separate contribution guide.",
+      "commit": "ebf0f0c00ceaff5d77d097b8aedd73dfe8d06c71",
+      "branch": "main",
+      "paths": [
+        ".github/PULL_REQUEST_TEMPLATE.md"
+      ]
+    },
+    "openai/codex": {
+      "kind": "limited",
+      "zh": "当前不接受外部代码或 PR。社区可以通过问题区提供复现、根因分析或设计反馈。",
+      "en": "No external code or PRs. Community routes include issue reproductions, root-cause analysis and design feedback.",
+      "commit": "ef5c0178b76343c8727a907f4ea56066b95fc2a7",
+      "branch": "main",
+      "paths": [
+        "docs/contributing.md"
+      ]
+    },
+    "torchgeo/torchgeo": {
+      "kind": "human",
+      "zh": "项目政策仅允许用大模型做代码评审。本人复现并自己表述，不要使用自动代写、代投。模板里的多项选择不等于许可。",
+      "en": "LLMs are allowed for code review only. Reproduce personally and write in your own words. Disclosure options in the template are not permission.",
+      "commit": "65a9525222709666672980c01e3334629888cc71",
+      "branch": "main",
+      "paths": [
+        ".github/AI_POLICY.md",
+        "docs/user/contributing.rst",
+        ".github/pull_request_template.md"
+      ]
+    },
+    "huggingface/peft": {
+      "kind": "gate",
+      "zh": "通常须关联已获批准的开放问题或讨论，核对指派。若主要由 AI 编写，不得填写人工创作声明。",
+      "en": "Check for an approved open issue or discussion, its assignment and a valid link. Do not claim human authorship for work mainly written by AI.",
+      "commit": "4461435226634ddd12b788d5a28cad6cb0f9c412",
+      "branch": "main",
+      "paths": [
+        "docs/source/developer_guides/contributing.md",
+        ".github/PULL_REQUEST_TEMPLATE.md"
+      ]
+    },
+    "huggingface/smolagents": {
+      "kind": "gate",
+      "zh": "先取得维护者对问题的确认和指派，在 PR 内按要求关联。代理须如实说明用例，不能编造。",
+      "en": "Obtain maintainer validation and assignment before coding. Link the issue in the PR. Do not fabricate a use case.",
+      "commit": "cc4678498680a31d22755137c40b4d62e78c2ff1",
+      "branch": "main",
+      "paths": [
+        "CONTRIBUTING.md",
+        ".github/PULL_REQUEST_TEMPLATE.md"
+      ]
+    },
+    "huggingface/accelerate": {
+      "kind": "proof",
+      "zh": "填写真实的使用场景。一般描述上限 250 个英文单词，缺少用例或超长可能自动关闭。核对例外。",
+      "en": "Use a real use case. The usual description limit is 250 words. Missing use cases or overlong descriptions can trigger closure. Check exceptions.",
+      "commit": "bcc1fe6c8a53945effd3987caf6ee2069148ae84",
+      "branch": "main",
+      "paths": [
+        "CONTRIBUTING.md",
+        ".github/PULL_REQUEST_TEMPLATE.md"
+      ]
+    },
+    "langfuse/langfuse": {
+      "kind": "review",
+      "zh": "大改先开问题讨论，标题遵循 Conventional Commits。按改动选择核心、文档或 SDK 仓库。",
+      "en": "Open an issue before significant changes. Use a Conventional Commits title. Pick the appropriate core, docs or SDK repository.",
+      "commit": "370bd76bf28d92c9b7140832dc3c3f97a812aa39",
+      "branch": "main",
+      "paths": [
+        "CONTRIBUTING.md",
+        ".github/PULL_REQUEST_TEMPLATE.md"
+      ]
+    },
+    "langchain-ai/langgraph": {
+      "kind": "human",
+      "zh": "只用英语。冗长、明显由 AI 生成的说明可能被忽略或关闭。先核对标题与问题关联规则。",
+      "en": "Use English. Long, obviously AI-generated descriptions may be ignored or closed. Check title and issue rules.",
+      "commit": "288f4046d72b2af31b1c5a9b3b8f5ce6a97ed0db",
+      "branch": "main",
+      "paths": [
+        ".github/PULL_REQUEST_TEMPLATE.md"
+      ]
+    },
+    "sgl-project/sglang": {
+      "kind": "proof",
+      "zh": "按改动提供精度或性能数据，核对标题和合并流程。不要把只讲文档的指南当代码规则。",
+      "en": "Provide accuracy or performance evidence as appropriate. Check title and review procedures. The documentation guide covers a narrower scope.",
+      "commit": "2625ee05a9f6a08deca157e253d96fd62b0e3ee9",
+      "branch": "main",
+      "paths": [
+        ".github/pull_request_template.md"
+      ]
+    },
+    "redai-studio/Relax": {
+      "kind": "proof",
+      "zh": "核对贡献流程、测试和 Python 文件的版权头。公开征集时间表与普通代码评审分开。",
+      "en": "Check hooks, tests and required Python headers. Treat program timelines separately from ordinary repository review.",
+      "commit": "1b21f032b0793db29f83c90b7d611396f54b21c1",
+      "branch": "main",
+      "paths": [
+        "CONTRIBUTING.md",
+        ".github/PULL_REQUEST_TEMPLATE.md"
+      ]
+    },
+    "OpenRLHF/OpenRLHF": {
+      "kind": "review",
+      "zh": "贡献说明要求在克隆后设置 pre-commit。该文件很短，查最新 PR 模板和维护者意见。",
+      "en": "Set up pre-commit after cloning. The guide is brief. Check current templates and maintainer expectations.",
+      "commit": "83b31eca3a5cf17afb46263cb33d518f519cffb9",
+      "branch": "main",
+      "paths": [
+        "CONTRIBUTING.md"
+      ]
+    },
+    "verl-project/verl": {
+      "kind": "review",
+      "zh": "按模块核对标题和测试。AI 辅助部分另指向仓内代理规则，提交前需阅读。",
+      "en": "Follow module-specific title and test guidance. The AI section points to further instructions in the repository.",
+      "commit": "9cd40aac10c2412ddb31fcc1728a14d0501e83a4",
+      "branch": "main",
+      "paths": [
+        "CONTRIBUTING.md",
+        ".github/PULL_REQUEST_TEMPLATE.md"
+      ]
+    },
+    "OpenDCAI/DataFlow": {
+      "kind": "pointer",
+      "zh": "首页列出代码贡献与交流入口。尚未核实具体的接收或 AI 规则。",
+      "en": "The README points to contributions and discussion. Detailed admission and AI rules remain unverified.",
+      "commit": "3025ae6a7928ce08203ad93860d07de69e3ed061",
+      "branch": "main",
+      "paths": [
+        "README.md"
+      ]
+    },
+    "PaddlePaddle/PaddleOCR": {
+      "kind": "proof",
+      "zh": "文档变动要求同步中英文。文件也含历史分支信息，按当前版本复核。",
+      "en": "Documentation changes should cover both Chinese and English. Recheck current branches as the guide includes older instructions.",
+      "commit": "5cf92330404ea5860077b488557bdce2268e980e",
+      "branch": "main",
+      "paths": [
+        "docs/community/code_and_doc.en.md"
+      ]
+    },
+    "NVIDIA/Isaac-GR00T": {
+      "kind": "review",
+      "zh": "指南欢迎问题和 PR，支持范围提到 N1.7。先用公开材料复现并核对目标版本。",
+      "en": "The guide welcomes issues and PRs and mentions N1.7 support. Reproduce publicly and check the target release.",
+      "commit": "83485ee431d67abd90f3d7032e917df368bef05f",
+      "branch": "main",
+      "paths": [
+        "CONTRIBUTING.md"
+      ]
+    },
+    "Physical-Intelligence/openpi": {
+      "kind": "proof",
+      "zh": "先在未改动的环境中复现。新增机器人或环境支持宜先提出功能请求。",
+      "en": "Reproduce against unmodified code. Consider a feature request before implementing support for new hardware or environments.",
+      "commit": "215abfb217dbac7d5f1273282331b9b1866c0479",
+      "branch": "main",
+      "paths": [
+        "CONTRIBUTING.md"
+      ]
+    },
+    "mani-skill/ManiSkill": {
+      "kind": "proof",
+      "zh": "按指南搭建隔离环境，注意默认快速测试会跳过部分慢测。按影响范围补验证。",
+      "en": "Follow the environment setup. The quick test selection can skip slow cases. Cover any affected behavior.",
+      "commit": "62ff3a5896b4d5b4cf0ac4c8d79afe600c9404a3",
+      "branch": "main",
+      "paths": [
+        "CONTRIBUTING.md"
+      ]
+    },
+    "moveit/moveit2": {
+      "kind": "proof",
+      "zh": "先读外部贡献指南，模板列了格式和回归测试。验证测试在修改前确实失败。",
+      "en": "Check the linked guide, formatting and regression test requirements. Show failure before the change.",
+      "commit": "10448d435b19a59d2346a0f5fed0efb9e7ac6dee",
+      "branch": "main",
+      "paths": [
+        "CONTRIBUTING.md",
+        ".github/PULL_REQUEST_TEMPLATE.md"
+      ]
+    },
+    "Farama-Foundation/Gymnasium-Robotics": {
+      "kind": "proof",
+      "zh": "按模板说明动机、问题、依赖和测试。模板没有说明所有准入条件。",
+      "en": "Report motivation, issue, dependencies and tests in the template. Check any additional requirements.",
+      "commit": "600a0b425b5a8df64927c88feb9f8b36d9bfeeb6",
+      "branch": "main",
+      "paths": [
+        ".github/PULL_REQUEST_TEMPLATE.md"
+      ]
+    },
+    "ros-controls/ros2_control": {
+      "kind": "pointer",
+      "zh": "首页欢迎参与评审并指向 ROS 控制项目的贡献指南。优先核对当前发行分支。",
+      "en": "The README invites review and points to the ROS control contribution guide. Check the active release branch.",
+      "commit": "f5c1cea4a22f454f7a11515033da42f3eb04a2d5",
+      "branch": "master",
+      "paths": [
+        "README.md"
+      ]
+    },
+    "google-deepmind/mujoco_playground": {
+      "kind": "pointer",
+      "zh": "首页提供站外贡献入口。先在相应版本文档核查流程和签署要求。",
+      "en": "The README points to external contribution docs. Check version and signing requirements there.",
+      "commit": "5b407ae3cf9c84d77ff4fac4503ef0e1c1846c8f",
+      "branch": "main",
+      "paths": [
+        "README.md"
+      ]
+    },
+    "Sage-PhysicalAI/InternNav": {
+      "kind": "unknown",
+      "zh": "首页有贡献章节，但本次快照中的指南链接为空。没有据此判断准入。",
+      "en": "The contribution link in this README snapshot was empty. Admission rules have not been established.",
+      "commit": "7a5c62400ac45b313d9b709c740b64191556a242",
+      "branch": "main",
+      "paths": [
+        "README.md"
+      ]
+    },
+    "nerfstudio-project/nerfstudio": {
+      "kind": "pointer",
+      "zh": "首页链接贡献教程，涉及新模型与数据集。到当前文档核对接入方式。",
+      "en": "The README links a contributor walkthrough including new models and datasets. Check current integration routes.",
+      "commit": "50e0e3c70c775e89333256213363badbf074f29d",
+      "branch": "main",
+      "paths": [
+        "README.md"
+      ]
+    },
+    "nerfstudio-project/gsplat": {
+      "kind": "proof",
+      "zh": "开发文档区分普通 CI 与 GPU 测试。涉及 GPU 的结果应说明实际跑过哪些测试。",
+      "en": "The development note distinguishes CI from GPU tests. State which hardware-specific tests were actually run.",
+      "commit": "512d366b67073d77ca099ede742683c165dfc23b",
+      "branch": "main",
+      "paths": [
+        "docs/DEV.md"
+      ]
+    },
+    "isl-org/Open3D": {
+      "kind": "proof",
+      "zh": "模板列出问题关联、变更类型和维护者编辑权限。核实个人分支权限影响。",
+      "en": "Check the issue, change type and fork edit permissions requested by the template.",
+      "commit": "d40a92d1f0631093bb624a79da2f56242b1be72b",
+      "branch": "main",
+      "paths": [
+        ".github/pull_request_template.md"
+      ]
+    },
+    "facebookresearch/sam2": {
+      "kind": "signature",
+      "zh": "指南要求核对并完成适用的贡献者许可协议。复核检查清单和验证要求。",
+      "en": "Check and complete the applicable contributor agreement. Review the testing checklist.",
+      "commit": "2b90b9f5ceec907a1c18123530e92e794ad901a4",
+      "branch": "main",
+      "paths": [
+        "CONTRIBUTING.md"
+      ]
+    },
+    "facebookresearch/pytorch3d": {
+      "kind": "signature",
+      "zh": "核对贡献者许可协议。新功能要解释可能受益的人群。",
+      "en": "Check the contributor agreement. Explain who benefits from a new feature.",
+      "commit": "590f1630a5c83e053d7f34af2b2c0b4cb3794282",
+      "branch": "main",
+      "paths": [
+        ".github/CONTRIBUTING.md"
+      ]
+    },
+    "EleutherAI/lm-evaluation-harness": {
+      "kind": "proof",
+      "zh": "参考项目看板、格式和测试说明。该窗口内未观测到 28 天内合并，不能据此认定仓库关闭。",
+      "en": "Review the project board, linting and test instructions. Zero observed 28-day merges in this window cannot establish closure.",
+      "commit": "f50cdef2834b9df0abc6cf3fdc1f52a5987aaad6",
+      "branch": "main",
+      "paths": [
+        "docs/CONTRIBUTING.md"
+      ]
+    },
+    "openai/evals": {
+      "kind": "unknown",
+      "zh": "模板包含特定历史模型的评测门槛，不能推断今天仍在接收。先核对近期维护状态。",
+      "en": "The template refers to historical model-specific conditions. Verify present maintenance and intake.",
+      "commit": "8eac7a7de5215c907fbddc30efdaf316913eccdd",
+      "branch": "main",
+      "paths": [
+        ".github/PULL_REQUEST_TEMPLATE.md"
+      ]
+    },
+    "rasterio/rasterio": {
+      "kind": "human",
+      "zh": "讨论必须本人参与，不要在评论粘贴模型输出。查完整 AI 使用与责任要求。",
+      "en": "Participate personally. Do not paste model output into comments. Check the full AI and accountability terms.",
+      "commit": "616764150c5e918181be948de5bb23f0813cbec1",
+      "branch": "main",
+      "paths": [
+        "CONTRIBUTING.rst"
+      ]
+    },
+    "geopandas/geopandas": {
+      "kind": "human",
+      "zh": "允许 AI 辅助，模板明确不欢迎与项目无关的全自动贡献。另查完整规范。",
+      "en": "AI assistance is allowed. The template discourages automated contributions from uninvolved accounts. Read full guidance.",
+      "commit": "aa3d02f15ffa7b06da21f0e58fb577a800a3d682",
+      "branch": "main",
+      "paths": [
+        ".github/PULL_REQUEST_TEMPLATE.md",
+        "CONTRIBUTING.md"
+      ]
+    },
+    "gee-community/geemap": {
+      "kind": "proof",
+      "zh": "按开发说明核对提交前清单和测试。没有据此推断人工或 AI 的准入政策。",
+      "en": "Check the testing and submission checklist. No inference about AI permissions from it.",
+      "commit": "c58cafd9f977916968577ea9bd0bbbe5fc93955e",
+      "branch": "master",
+      "paths": [
+        "docs/contributing.md"
+      ]
+    },
+    "stac-utils/pystac": {
+      "kind": "proof",
+      "zh": "建议先在问题区协调。依赖远端文件的新测试需留心录制规则。",
+      "en": "Coordinate in an issue first. Check recording rules for new tests relying on remote files.",
+      "commit": "028f6ae47761572beca38a5d2592219a9d54fcb1",
+      "branch": "main",
+      "paths": [
+        "docs/contributing.rst"
+      ]
+    },
+    "stac-utils/pystac-client": {
+      "kind": "proof",
+      "zh": "先协调问题，再完成格式、静态检查和测试。",
+      "en": "Coordinate on an issue, then pass formatting, lint and tests.",
+      "commit": "115ed814311afa3d0e8f38163540544264e2ab47",
+      "branch": "main",
+      "paths": [
+        "docs/contributing.rst",
+        ".github/pull_request_template.md"
+      ]
+    },
+    "RoboTwin-Platform/RoboTwin": {
+      "kind": "unknown",
+      "zh": "未核实当前准入条件。这里仅提供项目入口，查模板、组织规则和近期维护反馈。",
+      "en": "No verified intake rule. Start here and inspect templates, organization guidance and recent maintainer feedback.",
+      "commit": "11702113eb0ef07d57222e2de88770d020b925c5",
+      "branch": "main",
+      "paths": [
+        "README.md"
+      ]
+    },
+    "modelscope/DiffSynth-Studio": {
+      "kind": "unknown",
+      "zh": "未核实当前准入条件。这里仅提供项目入口，查模板、组织规则和近期维护反馈。",
+      "en": "No verified intake rule. Start here and inspect templates, organization guidance and recent maintainer feedback.",
+      "commit": "7d490db324a7da7a4d166bdb03fa50d3e4abf7a6",
+      "branch": "main",
+      "paths": [
+        "README.md"
+      ]
+    },
+    "unslothai/unsloth": {
+      "kind": "unknown",
+      "zh": "未核实当前准入条件。这里仅提供项目入口，查模板、组织规则和近期维护反馈。",
+      "en": "No verified intake rule. Start here and inspect templates, organization guidance and recent maintainer feedback.",
+      "commit": "7f6c84684810f6040f6e66835e2aed1824776573",
+      "branch": "main",
+      "paths": [
+        "README.md"
+      ]
+    },
+    "robocasa/robocasa": {
+      "kind": "unknown",
+      "zh": "未核实当前准入条件。这里仅提供项目入口，查模板、组织规则和近期维护反馈。",
+      "en": "No verified intake rule. Start here and inspect templates, organization guidance and recent maintainer feedback.",
+      "commit": "8471065f52d088a0070d310c0d6ed599d099089e",
+      "branch": "main",
+      "paths": [
+        "README.md"
+      ]
+    },
+    "OpenMOSS/VLABench": {
+      "kind": "unknown",
+      "zh": "未核实当前准入条件。这里仅提供项目入口，查模板、组织规则和近期维护反馈。",
+      "en": "No verified intake rule. Start here and inspect templates, organization guidance and recent maintainer feedback.",
+      "commit": "cf588fe60c0c7282174fe979f5913170cfe69017",
+      "branch": "main",
+      "paths": [
+        "README.md"
+      ]
+    },
+    "openvla/openvla": {
+      "kind": "unknown",
+      "zh": "未核实当前准入条件。这里仅提供项目入口，查模板、组织规则和近期维护反馈。",
+      "en": "No verified intake rule. Start here and inspect templates, organization guidance and recent maintainer feedback.",
+      "commit": "c8f03f48af692657d3060c19588038c7220e9af9",
+      "branch": "main",
+      "paths": [
+        "README.md"
+      ]
+    },
+    "viser-project/viser": {
+      "kind": "unknown",
+      "zh": "未核实当前准入条件。这里仅提供项目入口，查模板、组织规则和近期维护反馈。",
+      "en": "No verified intake rule. Start here and inspect templates, organization guidance and recent maintainer feedback.",
+      "commit": "448ca33ec61cec37876d29e48872dcd0ea112e5a",
+      "branch": "main",
+      "paths": [
+        "README.md"
+      ]
+    }
+  }
+}
